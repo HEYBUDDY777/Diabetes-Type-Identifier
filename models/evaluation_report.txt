@@ -1,0 +1,25 @@
+Diabetes Type Identifier - Model Evaluation Report
+==================================================
+
+Model: Logistic Regression
+  Accuracy: 0.6494
+  Precision: 0.7108
+  Recall: 0.6494
+  F1: 0.6660
+  ROC-AUC: 0.8055
+
+Model: Random Forest
+  Accuracy: 0.7468
+  Precision: 0.7660
+  Recall: 0.7468
+  F1: 0.7515
+  ROC-AUC: 0.8595
+
+Model: Decision Tree
+  Accuracy: 0.6558
+  Precision: 0.6623
+  Recall: 0.6558
+  F1: 0.6586
+  ROC-AUC: 0.6634
+
+BEST MODEL: Random Forest
